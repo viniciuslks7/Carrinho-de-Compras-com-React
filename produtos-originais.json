@@ -1,0 +1,40 @@
+{
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Camiseta Azul",
+      "preco": 49.9,
+      "imagem": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400"
+    },
+    {
+      "id": 2,
+      "nome": "Boné Vermelho",
+      "preco": 29.5,
+      "imagem": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=400"
+    },
+    {
+      "id": 3,
+      "nome": "Tênis Esportivo",
+      "preco": 159.9,
+      "imagem": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400"
+    },
+    {
+      "id": 4,
+      "nome": "Jaqueta Jeans",
+      "preco": 199,
+      "imagem": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400"
+    },
+    {
+      "id": 5,
+      "nome": "Relógio Digital",
+      "preco": 89.9,
+      "imagem": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400"
+    },
+    {
+      "id": 6,
+      "nome": "Mochila Escolar",
+      "preco": 119.9,
+      "imagem": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400"
+    }
+  ]
+}
